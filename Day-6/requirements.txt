@@ -1,0 +1,10 @@
+langgraph
+langchain
+langchain-groq
+langchain-community
+chromadb
+pydantic
+typing-extensions
+wikipedia
+arxiv<2.0.0
+ipython
